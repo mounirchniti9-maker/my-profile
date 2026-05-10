@@ -1,0 +1,112 @@
+:root {
+      --purple: #5b4fcf;
+      --green: #4caf7d;
+      --text: #1a1a2e;
+      --muted: #555;
+      --bg: #f9f9fb;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 48px 32px;
+      max-width: 860px;
+      line-height: 1.7;
+    }
+
+    h1 {
+      font-family: 'Syne', sans-serif;
+      font-size: 2.4rem;
+      font-weight: 800;
+      color: var(--purple);
+      margin-bottom: 20px;
+    }
+
+    .avatar {
+      width: 88px;
+      height: 88px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: top;
+      margin-bottom: 20px;
+      border: 3px solid var(--purple);
+      display: block;
+    }
+
+    .bio {
+      font-size: 1rem;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .discover-link {
+      display: inline-block;
+      color: var(--purple);
+      font-weight: 600;
+      text-decoration: none;
+      margin-bottom: 32px;
+      font-size: 0.95rem;
+    }
+
+    .discover-link:hover { text-decoration: underline; }
+
+    .section-title {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--green);
+      margin-bottom: 6px;
+      margin-top: 28px;
+    }
+
+    .section-desc {
+      font-size: 1rem;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .section-desc strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .follow-section {
+      margin-top: 36px;
+    }
+
+    .follow-title {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--green);
+      margin-bottom: 14px;
+    }
+
+    .social-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .social-list li a {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--purple);
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: opacity 0.2s;
+    }
+
+    .social-list li a:hover { opacity: 0.7; }
+
+    .social-list li a svg {
+      width: 22px;
+      height: 22px;
+      flex-shrink: 0;
+    }
